@@ -254,3 +254,4 @@ Comparing the two latest 12-month periods:
 - [Python Notebook](notebooks/Zomato_Swiggy_Customer.ipynb)
 - [Model Evaluation Summary](model/model_evaluation_summary.md)
 - [Power BI Dashboard (.pbix)](https://github.com/snehaautade123/zomato-swiggy-customer-experience-analysis/releases/tag/v1.0)
+- ![Power BI Dashboard](powerbi/dashboard_screenshot.png)
